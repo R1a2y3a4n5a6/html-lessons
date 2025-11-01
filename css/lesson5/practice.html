@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News</title>
+
+    <style>
+        body{
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwTf2RHT59P9-ZgUY6Q3mWcpzaV8Ag_LXnkw&s");
+            background-size: cover;
+        }
+
+        .header{
+            display: flex;
+            justify-content: space-around;
+            width: 800px;
+            height: 50px;
+            margin: auto;
+            background-color: lightblue;
+            color: blue;
+            border-radius: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+
+        .main{
+            display: flex;
+            margin-top: 20px;
+            justify-content: space-around;
+            background-color: rgba(255, 255, 255, 0.5);
+            position: relative;
+        }
+
+        h2{
+            text-align: center;
+        }
+
+        .hr{
+            width: 500px;
+        }
+
+        .header > ul{
+            display: flex;
+            list-style-type: none;
+            gap: 25px;
+        }
+
+        table, th, td{
+            margin: auto;
+            border: 1px solid black;
+            border-collapse: collapse;
+            opacity: 1;
+        }
+
+        img{
+            width: 50px;
+            height: 50px;
+            border-radius: 70%;
+        }
+
+        .table, .ad{
+            width: 20%;
+            height: 70vh;
+            background-color: rgba(255, 255, 255, 0.767);
+            position: relative;
+        }
+
+        .news{
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+            height: 70vh;
+            background-color: white;
+            text-align: center;
+        }
+
+        .table-head{
+            background-color: green;
+            color: white;
+        }
+
+        .ad-banner{
+            width: 250px;
+            height: 150px;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <ul>
+            <li>Главная</li>
+            <li>Новости спорта</li>
+            <li>Новости бизнеса</li>
+            <li>Контакты</li>
+        </ul>
+        <ul>
+            <li>Регистрация</li>
+            <li>Выход</li>
+        </ul>
+    </div>
+
+    <div class="main">
+        <div class="table">
+            <h2>Курсы валют</h2>
+            <hr>
+            <table>
+                <tr class="table-head">
+                    <th>Валюта</th>
+                    <th>Продажа</th>
+                    <th>Покупка</th>
+                </tr>
+                <tr>
+                    <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThVR3t2qRDsxb1s0qIRDPZam_Cz23z5uWaGg&s" alt="america">Доллар</td>
+                    <td>82.5</td>
+                    <td>83.8</td>
+                </tr>
+                <tr>
+                    <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9g4KpnZj_wgkidk-Iy3tzwG84qWL0yo3U2g&s" alt="europe">Евро</td>
+                    <td>85.5</td>
+                    <td>87.8</td>
+                </tr>
+                <tr>
+                    <td><img src="data:image/png;base64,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" alt="russia">Рубль</td>
+                    <td>1.3</td>
+                    <td>1.5</td>
+                </tr>
+                <tr>
+                    <td><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAA3lBMVEX///8Ar8r1xUYAr8wArs4Ars8ArMgAqsf/xjr3xUQArsz8xj75xUIAr8kAr8b9xjwArdJpxtlCvdP/xzb4xj6m3uny/P3Q7PI6utG/6O/2/f7c8vbuxUeu4eqJ1eN0zd2kvIJktqbm9vnWwl3pxFEAsMO+v29cwdbLwWSY2ubdw1VvtqHixE0psbx+uJqhu46hvIOuvXtStK7FwGpot5s9s7W3vnaSuo2bu4iDuJeMupGfupBStapStLPOwWKXu4j/yCZ2uZWCuouxvXxotaxxuJzXwlazv2/kw1VVtaae36kpAAAKoElEQVR4nO2d/UPaOhfH1yaBvtEirZMrVam0lRXKpKwoTHB7Nhz7//+hJwWd8tKWVNOi5HPvL7vKXb+ck3NOTtLk0ycGg8FgMBgMBoPBYDAYDAaDwWAwGAwGg8FgMBgMBoPBYDAOl9PT06IfgQqfGydn5xdHV7VavV6v1a6OLs7PThqfi36sN6JxdlGvcKUF3JLHP1TqF2cnRT/eK7k8rpXK5RIHuG0ArlQula6OL4t+zKw0zuuRujTwV1A/bxT9sORcfqmX0tX9U1mqf3lflmwcceWd5T2JPHo/Y/K/2g7OuUVjuf5f0Y++Exn1LSjX9l/jySv0LTXut69eHhGEl+3g8bjHMeeYe62+pcbjooXE0KiRxs84yrW9zI9vY8AlJbB/Zjy9Km8vzTJSvtqzOUij/nYGXFKq75WnnoG3Fhh56lnRsp758rYe+ggofyla2BMXbxVD1ylfFC1tydHbe+gTpaOixUVc0ROIJV4VLQ9bkJaLLikXLpGiiy4p2lEvaAvEEgsNN1/ouuiSIpPGWR4CscTCUn8D0Ej0mwBQUAF3+ua1aBylejFlONVEuCaxkJxxnM8gXFIuYL7YiGnV0wFw+Q/FWjYflb7BTJ8r1fIWmNVHkZ3tc7n76WXGKANCPcjq3fkuN2YtR6WefpPNTXMuUE+yJgo0lNso42dLeXbDM4YZbENPmatZFeYYbP7LnAqBJ9hZFXLl/JZtMpsQR5pmIGX9cH5GzG5C7KYos8AcjVjL+IAAIk5VVQ7BjAkjLyOeZDMh4oKx2/I8rzW4CSrZAmo5n3CaKRci9dY2ZEURRVFRZNluOlk05pMTLzM8mVS5N2SRf0aUtaaaZUTmsXqaoTeDQk97qW+BbAfkZsylOq2TC+yIyrq+yI7GiFxiDrGmQTwKUU/eMOBSojYmlliiP088J1UIrRiBGKFHKrF0Tl0hsZM6fKxA7Kg+aWqs0xZ4SRpn0GDbGHxCaZEG1DLtaEo6t5c6WoJAntdGhNNF6tGUuOhuJZkQ+ynpZIp6Y5FQIAiSTYiN2CH00xJdgaS5Av4yUhQqLqHCMt18QbwW040PpI9uylcIFdJdpyFdL/SFFIE4JxI23yivJxJmQ8lKG4a4Pu0RuinVwu1zhez7hmM5XeFXsnwBKjQbpw2iZ8EKv6crNJqklRvNUEPaJ4Vfd1DYJ1RItW96RqpwBy81moRVTYlmME2eWKgb5UlazbYYh5t1m+MkKqQ5vUhMFpK30bAH4Q7Z4m49lqL2PCm8Uk0XiU0ox+RVTloNthUzLePzxqrlgcSpvJlkRKrtqMSle9WWf6PeZEUidJMLb1y1TVfsBYIR+i0ndv6p1t6JvWDkafdVxV3xVKmT5qZr0yc0EKv3mpcYXmmm/ASFvoT68hSYa2u86jzZTcU1hwS2CaZaH0l+fLlKUeFpbNEGx8ZttaOZjm2Eq26aki/k2xVzgdCwHVPrVK+1cWwSodjIiFcoWYJsSYZmtYT1J/OSRqK4NuLgWJh2NANasmDFxlOK+4fiFeIIL5tqUxv05daa9jApJQp/176PltwfaH3VVKbxQ5FmMyp+HGIhsutoiqusuSmHxvEShetVHdhJ8f9B811ZDuNTYiGRBqh45AizobKlzoTNuHiqDddkoL7Bi8pwJmi31fiUSFNhXD6UOj96qKUoP6PeqLH+bOh2c9UiGoNaf91OjhFN+n8aSqs6+hE3EKnmw9iaptLSZ76p2LYo8vLGZAHNtixcKMZGTx/nmyj4mKLpj/R2zF9Ft6aJrUuBz2sdSxAV2TS2NLKhPxBWNSrCdLJRxfpGZGtRFKyeZsZ2w6nWpfFzCxgIWu9GcEfBzJAHG6kMwKCtydH6KB+tkcpCy5I2FMC2gn+Kh+d4rGmT2HRIdW6RMD9EHUNvuqYDUcALWxrZAPnjgW3iYWba7bG/ZcMCHGmKYc95sd8XDCs+WVCdHybN8bFEea4MEYcCg9/qYhBxfhiGfmXrVgUQ8kI7cKq82ZVFK2FWTHWOn9SnAdXAUBS9EgUW3YsbRCB+b3hXG0sSnGg4BgXVpI4XzT5NQq8NhFPfN/8EURWGmrpLuj9PGsh3KArKiuI5E28S/xdVqG76TuqXDvX+N3O5Ni+19Y1clyJwqEcfBcHvsfltqLcSGuF0F7qT2hjgWhdEoxN9+cAxhT6JFaW+vlwOlnDhIAtewsIp5Z534roFDDx9Gi6fOBQFd+etTwC6+nD5hThTWdRdNeGTlNctGokrM1LV8lx/8agwtPWWv5sZod8SxEerOTPBtqpJv0157Sll/XAy8Uddd/Gsku/qfEJWewZZpj5d7lgEXK/b5FI+RFdgci8KBA+6LBiPPgYn/e5QTTMjVPs6LnCWAsOWZl//8ZN+n/oacPI6PpDUsDP1nv4EpXt+JCVphFKPfwjgMu6C6v90WR7cJX4j1Nfx0/Zi+L9awuB5+oQsrdtTUcw5UUiddedW9TGvAN/V/nScmF/+p5D6zra0FcTw988H43ltHgWiYDcnmxtn8X+ZNG39lnv6Aaje60Z3OkvJo9T306TuiZJCz7D96r/nhCEvy4Z3bTlVhGA0oZAgQlW/05wb8osCG4R90x3fOSkZJoc9Ual7FYDTuX5oj/8VJZI/EDVN0AVz0Pze+wu4ztd+29QETdZeziCQ9cN4+JO6RSqHfW07LHRXmkbXeRFfkN8Z3/aH07mh69e4oBN03bBbg2bvRbfJcdtW6GzOGdfJYx/0DvtLVcsdBC9HXuSYCM+dmqbT1rt4muw7HEIv9EgVe36T5qFcTvtLd9kjLEG/Oe1x62UbQI6r9yoQrk+hUOjJenOX3VG5nLC00z5vgEDPbd6t7XSWhqa/UbHgr6OvG+7mDzbJ6d2nXffqS3j8/ZyFz5aBlUHLX08Gqt/pe9Oxn5IGl9CuSZ/Y/X0LSQLOo0KAcM15s/niacWf+CrcbRqS20szWd6ZgWGTn647ogQXpEfQR/J78Yn8vSccQlu9znh15i5Zt7c3o07g+85OWzBzfHmN2IjV68Hdtax/W7XhxJQxmiCY3e4um9tyfHeN1Ijomp+3Ddn0fR8C6dEpgbTocPOi7QmCnbi/ZEmuLzsT7o1yzIf5oH/7/fsYl21/v/1FECLJjxaqeMVQWrA3Smpb/FOY64mKZO8+VRwHlzQQVoE/6cxmvd7o5tdUVnhF1EZN/gZJu/Tlcj6oJtu73OO5IQiCHP0rK/ifwbSLYOKM/hmQ87vcmd7Hd/XWUBgMhaEr3HvCrN11nB3lcUWcG0GcMcDEG1VvWpzrVgfTitVBEsmexPzPVMhwLgZAkFM5gOu2isTtNPRefLaII2o+/NkmB3A+zQGcMZTbETWFnRN1AGd9HcB5bQdw5t4BnJt4AGdfUrbiPpxfSnUsFu+iSz78OcIHcBb0AZznfQBnsh/AufqYsw9+N8Knxf0Wb2TGPb3fAnP8JgFnf+8owXw+et09Ogt9R/t941zjdXcFlUp7fldQxCvueyq9h/ueIjLf2fVO9EVkuHet/J7uXYuIbj4kuTuv9s7uzlvwwe8/XHJ5fJVyh2X5Pd9h+Ujj7KIWcw9p7f3fQ/rEx75LdpWPeh8wg8FgMBgMBoPBYDAYDAaDwWAwGAwGg8FgMBgMBoPBYDAYu/F/nk/9k1aHM/sAAAAASUVORK5CYII=" alt=""> Тенге</td>
+                    <td>0.12</td>
+                    <td>0.2</td>
+                </tr>
+                <tr>
+                    <td><img src="data:image/png;base64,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" alt="">Сум</td>
+                    <td>0.0003</td>
+                    <td>0.0005</td>
+                </tr>
+            </table>
+        </div>
+        <div class="news">
+            <h2>Новости</h1>
+            <hr class="hr">
+            <a href="">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+            <a href="">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+            <a href="">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+            <a href="">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+            <a href="">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+            <a href="">Lorem ipsum dolor sit amet consectetur adipisicing elit.</a>
+        </div>
+        <div class="ad">
+            <h2>Реклама</h2>
+            <hr>
+            <img class="ad-banner" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQMxssdubldqYs74LP_AGq2hivKoL5KbQTLQ&s" alt="">
+        </div>
+    </div>
+</body>
+</html>
